@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ติดต่อเรา</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header id="navbar">
+    <nav class="navbar">
+      <h1 class="logo">เที่ยวเขาค้อ</h1>
+      <ul>
+        <li><a href="index.html">หน้าหลัก</a></li>
+        <li><a href="places.html">สถานที่ท่องเที่ยว</a></li>
+        <li><a href="cafes.html">คาเฟ่</a></li>
+        <li><a href="contact.html" class="active">ติดต่อเรา</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="section fade-section">
+    <h2>📞 ติดต่อเรา</h2>
+    <form class="contact-form" onsubmit="sendMessage(event)">
+      <input type="text" id="name" placeholder="ชื่อของคุณ" required>
+      <input type="email" id="email" placeholder="อีเมล" required>
+      <textarea id="message" placeholder="ข้อความของคุณ" required></textarea>
+      <button type="submit" class="btn">ส่งข้อความ</button>
+    </form>
+  </section>
+
+  <section class="map fade-in">
+    <iframe src="https://maps.google.co.th/?q=,%20(%C7%D4%C3%D4%C2%D0%E0%CE%D2%CA%EC)" 
+      width="100%" height="400" style="border:0;" allowfullscreen></iframe>
+  </section>
+
+  <button id="toTopBtn">⬆</button>
+</body>
+</html>
